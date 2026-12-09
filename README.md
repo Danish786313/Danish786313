@@ -4,9 +4,9 @@
 
 I independently architect, build, and deploy complete web applications from **0% to 100%**—combining responsive **React.js / Angular** frontends with scalable **Node.js, Express.js, MySQL, MongoDB, Redis, RabbitMQ, BullMQ, Docker, and AWS** backends.
 
-<p>
+<!-- <p>
   <img src="https://komarev.com/ghpvc/?username=Danish786313&label=Profile%20views&color=00AD9F&style=flat-square" alt="Profile views" />
-</p>
+</p> -->
 
 <p>
   <a href="https://danishsoft.netlify.app/">
